@@ -1,0 +1,74 @@
+.faq-page {
+  width: 100%;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+.faq-hero {
+  position: relative;
+  min-height: 300px;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  background-color: #1c1c1c;
+  background-image: url("./BannerFAQ.png");
+  background-size: cover;
+  background-position: center;
+}
+
+.faq-top__overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(18, 18, 18, 0.45);
+}
+
+.faq-top__title {
+  position: relative;
+  z-index: 1;
+  margin: 0;
+  color: #ffffff;
+  font-size: clamp(2.5rem, 6vw, 4.25rem);
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  line-height: 1;
+}
+
+/* Q&A Section */
+.faq-content {
+  background-color: #ffffff;
+  color: #181818;
+  padding: 56px 24px 72px;
+}
+
+.faq-container {
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+.faq-list {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.faq-item {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.faq-q,
+.faq-a {
+  margin: 0;
+  font-size: 0.95rem;
+  line-height: 1.55;
+}
+
+.faq-q {
+  font-weight: 500;
+}
+
+.faq-a {
+  font-weight: 400;
+  color: #222222;
+}
