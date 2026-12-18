@@ -1,0 +1,232 @@
+:root{
+    --Text-White: hsl(0, 20%, 96%);
+    --Background-Gray: hsl(0, 0%, 7%);
+    --Hover:hsl(0, 0%, 20%);
+
+}
+/* -------------------------------------------------------------------------------------- */
+
+header{
+    display: flex;
+    height: 12vh;
+    max-width: 100vw;
+    background-color:var(--Background-Gray);
+    overflow: hidden;
+}
+
+#Logo{
+    width: 15vw;
+}
+
+#Logo p{
+    color: var(--Text-White);
+    text-wrap: nowrap;
+}
+
+nav{
+    margin: 0px 42px;
+    display: flex;
+    flex-direction: row;
+    width: 100vw;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.item{
+    width: auto;
+    padding: 10px 18px;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    text-align: center;
+}
+
+.item:hover{
+    background-color:var(--Hover) ;
+}
+
+.Head_Navigation{
+    display: flex;
+    flex-direction: row;
+    gap: 2vw;
+}
+
+.Head_Navigation a{
+    text-decoration: none;
+    color: var(--Text-White);
+}
+
+.Footer_Navigation{
+    padding: 15px 42px;
+    background-color: var(--Background-Gray);
+    height: fit-content;
+    color: var(--Text-White);
+    overflow: hidden ;
+}
+
+#Footer_Container1{
+    padding: 10dvh 0px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center; 
+    width: 100%;  
+}
+
+#Footer_Container1 img{
+    max-width: 45vw;
+    margin-left: -2dvw;
+}
+
+#Footer_Container1 #Logo{
+    width: fit-content;
+}
+
+#Footer_Container1 p{
+    margin: 0;
+    font-size: clamp(1rem, 0.804rem + 0.87vw, 1.5rem);
+}
+
+#Right_Side_Foot{
+    display: flex;
+    flex-direction: row;
+    text-wrap: nowrap;
+    gap: 120px;
+}
+
+#Kiri{
+    display: flex;
+    flex-direction: column;
+    font-size: clamp(0.75rem, 0.705rem + 0.23vw, 0.875rem);
+}
+
+#Kiri h3{
+    color: var(--Text-White);
+    margin-top: 0;
+    margin-bottom: 10px;
+    font-size: clamp(0.875rem, 0.784rem + 0.45vw, 1.125rem);
+}
+
+#Kiri a{
+    text-decoration: none;
+    color: var(--Text-White);
+}
+
+#Kiri .item{
+    width: auto;
+    padding: 5px 9px 5px 0px;
+    box-sizing: border-box;
+    text-align: left ;
+}
+
+#Footer_Container2{
+    display: flex;
+    flex-direction: column;
+}
+
+#Right_Reserved{
+    width: 100%;
+    border-top: 1px solid var(--Text-White);
+}
+#Right_Reserved p {
+    color: var(--Text-White);
+}
+
+/* ------------------------------------------Tablet------------------------------------------------ */
+@media screen and (min-width: 768px) and (max-width: 1023px){
+    nav{
+        margin: 0px 32px;
+    }
+    
+    .Footer_Navigation{
+        padding: 15px 32px;
+        background-color: var(--Background-Gray);
+        height: fit-content;
+        color: var(--Text-White);
+        overflow: hidden ;
+    }
+    
+    #Footer_Container1{
+        gap: 25%;
+    }
+
+    #Footer_Container1 img{
+        max-width: 30vw;
+        margin-left: -20px;
+    }
+
+    #Right_Side_Foot{
+        gap: 30px;
+        padding-right: 5px;
+    }
+
+    .item{
+        /* tambahan */
+        text-align: left;
+    }
+}
+
+/* ------------------------------------------HP------------------------------------------------ */
+@media screen and (max-width: 767px) {
+    #Logo{
+        align-items: center;
+        width: 200px;
+        text-align: center;
+    }
+
+    header{
+        height: auto;
+        padding: 40px 0px 10px 0px;
+    }
+
+    nav{
+        margin: 0px 16px;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .item{
+        padding: 5px 9px;
+        
+        /* tambahan */
+        font-size: clamp(0.75rem, 0.659rem + 0.45vw, 1rem);
+    }
+
+    .Head_Navigation{
+        border-top: 1px solid var(--Text-White);
+    }
+    
+    .Footer_Navigation{
+        padding: 20px 16px 20px 16px;
+    }
+
+    #Footer_Container1{
+        padding: 4dvh 0px;
+        display: flex;
+        flex-direction: column;
+        align-items:center; 
+        width: 100%;  
+        gap: 30px;
+    }
+
+    #Footer_Container1 img{
+        max-width: 200px;
+        margin-left:0px;
+    }
+    
+    #Right_Side_Foot{
+        gap: 70px;
+    }
+
+    #Kiri{
+        display: flex;
+        flex-direction: column;
+    }
+
+    #Right_Reserved{
+        margin-top: 10px;
+        text-align: center;
+    }
+}
+

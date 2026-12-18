@@ -1,0 +1,374 @@
+@font-face {
+    font-family: Poppins;
+    src: url(Poppins-Regular.ttf) format('truetype');
+    font-weight: 400; 
+    font-style: normal; 
+    font-display: swap; 
+}
+
+@font-face {
+    font-family: Poppins;
+    src: url(Poppins-SemiBold.ttf) format('truetype');
+    font-weight: 600; 
+    font-style: semibold; 
+    font-display: swap; 
+}
+
+@keyframes muncul_samping_4{
+    from{
+        opacity: 0 ;
+        transform: translateX(-100px);
+    }
+
+    to{
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes muncul_Block_atas_2{
+    from{
+        clip-path: inset(0 0 100% 0);
+        transform: scale(0);
+        transform-origin: top;
+    }
+
+    to{
+        clip-path: inset(0 0 0% 0);
+        transform: scale(1);
+        transform-origin: top;
+    }
+}
+
+@keyframes muncul_Block_samping_21{
+    from{
+        opacity: 0;
+        clip-path: inset(0 100% 0 0);
+    }
+
+    to{
+        opacity: 1;
+        clip-path: inset(0 0% 0 0);
+    }
+}
+
+@keyframes muncul_atas_3{
+    from{
+        opacity: 0 ;
+        clip-path: inset(0 0 100% 0);
+    }
+
+    to{
+        opacity: 1;
+        clip-path: inset(0 0 0% 0);
+    }
+}
+
+
+body {
+  font-family: 'Poppins', sans-serif;
+  font-optical-sizing: auto; 
+  font-weight: 400; 
+  font-style: normal; 
+  margin: 0px;
+}
+
+p, button{
+    /* Px of min 14 and max 16 */
+    font-size:clamp(0.75rem, 0.643rem + 0.48vw, 1rem);
+    color: var(--Background-Gray);
+} 
+h3{
+    /* Px of min16 max:21 */
+    font-size: clamp(1rem, 0.804rem + 0.87vw, 1.5rem);
+    margin-bottom: -8px;
+    margin-top: none;
+    color: var(--Background-Gray);
+}
+:root{
+    --Text-White: hsl(0, 20%, 96%);
+    --Background-Gray: hsl(0, 0%, 12%);
+}
+
+/* ^ atas - bagian untuk mengedit keseluruhan file */
+
+
+/* --------------------Perbatasan--------------------------------- */
+
+
+/* v Bawah - bagian untuk mengedit kusus bagian bagian dari isi konten */
+
+.Contain-all{
+    margin: 8vh 42px;
+    display: flex;
+    flex-direction: column;
+    row-gap: 20vh;
+}
+
+.First{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    column-gap: 5%;
+    
+    text-wrap: balance;
+}
+
+#image1{
+    min-width: 45vw;
+}
+
+.Second{
+    display: flex;
+    flex-direction: column;
+    row-gap: 2%;
+}
+
+.Second-1{
+    display: flex;
+    flex-direction: column;
+}
+
+.Second-2{
+    display: flex;
+    justify-content: space-between;
+    flex-direction: row;
+    gap: 5%;
+}
+
+.box{
+    max-width: 35%;
+    display: flex;
+    flex-direction: column;
+    padding: 1% 0% 0% 0%; /*Atas Kanan Bawah Kiri*/
+    align-items: center;
+    align-content: center;
+    background-color: var(--Background-Gray);
+    box-shadow: 0px 3px 4px 0px rgba(84, 84, 84, 0.415) ;
+    overflow: hidden;
+
+    p {color: var(--Text-White);}
+
+    h3 {color: var(--Text-White);}
+
+    /*Animasi*/
+    animation: muncul_Block_atas_2 1s linear ;
+    animation-timeline: view();
+    animation-range: entry 0% cover 40%;
+}
+
+.image2{
+    width: 85%;
+}
+
+.box-text{
+    padding: 10% 10%;
+    text-align: center;
+    text-wrap: balance;
+}
+
+.Third{
+    display: flex;
+    flex-direction: Column;
+}
+
+.Third-1{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    column-gap: 5vw;
+    align-items: center;
+    text-wrap: balance;
+}
+
+button{
+    height: fit-content;
+    box-sizing: border-box;
+    border: 1px solid var(--Background-Gray);
+    padding: 1% 5%;
+    corner-shape: squircle;
+    border-radius: 30px;
+    background-color: var(--Background-Gray);
+}
+
+button a{
+    text-decoration: none;
+    color: var(--Text-White);
+    text-wrap: nowrap;
+}
+
+button:hover{
+    transition: ease-in 0.2s;
+    background-color: var(--Text-White);
+    border: 0.2px solid var(--Background-Gray);
+    box-shadow: 0px 0px 10px 2px rgba(84, 84, 84, 0.415) ;
+
+    a{color: var(--Background-Gray);}
+}
+
+.Third-2{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    grid-template-rows: repeat(5,15vh);
+    gap: 1.5vmin;
+}
+
+.box_contain{
+    background-color: rgb(30, 30, 35);
+    width: 100%;
+    height: 100%;
+    overflow:hidden;
+    object-fit:cover;
+
+    /* Animasi */
+    animation: muncul_atas_3  1s linear ;
+    animation-timeline: view();
+    animation-range: entry 0% cover 20%;
+}
+
+.Fourth{
+    border: solid black 1px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    column-gap: 10%;
+    padding: 5% 5%;
+
+    /* Animasi */
+    animation: muncul_samping_4 1s linear ;
+    animation-timeline: view();
+    animation-range: entry 0% cover 40%;
+}
+
+#Fasticon{
+    width: 50%;
+}
+
+/* ------------------------------Tablet------------------------------------------------------- */
+@media screen and (min-width: 768px) and (max-width: 1032px){
+    .Contain-all{
+        margin: 5vh 24px;
+        row-gap: 3vh;
+    }
+
+    #image1{
+       min-width: 55vw;
+    }
+
+    .box{
+        /*Animasi*/
+        animation: muncul_Block_atas_2 1s linear ;
+        animation-timeline: view();
+        animation-range: entry 0% cover 20%;
+    }
+
+    .Third-2{
+        display: grid;
+        grid-template-rows: repeat(5,9vh);
+        gap: 1vmin;
+    }
+}
+
+/* ------------------------------Handphone------------------------------------------------------- */
+@media screen and (max-width: 767px) {
+    .Contain-all{
+        margin: 0vh 16px 5vh 16px;
+        row-gap: 5vh;
+    }
+    .First{
+        flex-direction: column;
+        text-align: center;
+        column-gap: 5%;
+        padding: 0%;
+    }
+
+    #image1{
+        min-width: 100vw;
+    }
+
+    .Second-1{
+        align-content: center;
+        text-align: center;
+    }
+
+    .Second-2{
+        display: flex;
+        justify-content: none;
+        flex-direction: column;
+        row-gap: 16px;
+    }
+
+    .image2{
+        width: 45vw;
+        object-fit: cover;
+        box-shadow:  16px 0px 20px 2px rgba(0, 0, 0, 0.415) ;
+    }
+
+    .box{
+        max-width: 100%;
+        height: fit-content;
+        display: flex;
+        padding: 1% 0% 1% 1%; /*Atas Kanan Bawah Kiri*/
+        flex-direction: row;
+        box-shadow: 0px 0px;
+
+        animation: muncul_Block_samping_21 2s linear ;
+        animation-timeline: view();
+        animation-range: entry 0% cover 20%; 
+    }
+
+    .box-text{
+        padding: 0%;
+        padding-left: 4%;
+        padding-right: 2%;
+        text-align: left;
+
+        /* Added */
+        align-items: center;
+        justify-content: center;
+    }
+
+    .Third{
+        /* added */
+        row-gap: 2vh;
+        
+    }
+
+    .Third-1{
+        display: flex;
+        flex-direction: column;
+        justify-content: none;
+        row-gap: 2vh;
+        align-items: center;
+
+        /* Added */
+        text-align: center;
+    }
+
+    .Third-2{
+        grid-template-columns: repeat(1,1fr);
+        grid-template-rows: auto;
+        gap: 1vmin;
+    }
+
+    .box_contain{
+        /* Added */
+        object-position: 20% 45%;
+    }
+
+    .Fourth{
+        flex-direction: column;
+        column-gap: 0%;
+        padding: 5% 5%;
+        
+        /* added */
+        text-align: center;
+    }
+
+    #Fasticon{
+        width: 30%;
+        height: 30%;
+    }
+}
