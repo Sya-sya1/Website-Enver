@@ -177,6 +177,7 @@ nav {
 #Footer_Container1 p {
     margin: 0;
     font-size: clamp(1rem, 0.804rem + 0.87vw, 1.5rem);
+    color: var(--Text-White);
 }
 
 #Right_Side_Foot {
