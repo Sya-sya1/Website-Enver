@@ -4,45 +4,6 @@
     --Hover:hsl(0, 0%, 20%);
 
 }
-
-
-@font-face {
-    font-family: Poppins;
-    src: url(Poppins-Regular.ttf) format('truetype');
-    font-weight: 400; 
-    font-style: normal; 
-    font-display: swap; 
-}
-
-@font-face {
-    font-family: Poppins;
-    src: url(Poppins-SemiBold.ttf) format('truetype');
-    font-weight: 600; 
-    font-style: semibold; 
-    font-display: swap; 
-}
-
-body {
-  font-family: 'Poppins', sans-serif;
-  font-optical-sizing: auto; 
-  font-weight: 400; 
-  font-style: normal; 
-  margin: 0px;
-}
-
-p{
-    /* Px of min 14 and max 16 */
-    font-size:clamp(0.75rem, 0.643rem + 0.48vw, 1rem);
-    color: var(--Background-Gray);
-} 
-h3{
-    /* Px of min16 max:21 */
-    font-size: clamp(1rem, 0.804rem + 0.87vw, 1.5rem);
-    margin-bottom: -8px;
-    margin-top: none;
-    color: var(--Background-Gray);
-}
-
 /* -------------------------------------------------------------------------------------- */
 
 header{
@@ -96,7 +57,7 @@ nav{
 }
 
 .Footer_Navigation{
-    padding: 15px 42px 15px 42px;
+    padding: 15px 42px;
     background-color: var(--Background-Gray);
     height: fit-content;
     color: var(--Text-White);
@@ -178,7 +139,7 @@ nav{
     }
     
     .Footer_Navigation{
-        padding: 15px 32px 15px 32px;
+        padding: 15px 32px;
         background-color: var(--Background-Gray);
         height: fit-content;
         color: var(--Text-White);
